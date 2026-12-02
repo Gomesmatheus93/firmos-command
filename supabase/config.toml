@@ -1,0 +1,12 @@
+# Configuração mínima do Supabase CLI para este projeto.
+project_id = "firmus-comand"
+
+[auth]
+# Donos criam conta pela tela de login (aba "Criar conta") e passam pelo onboarding.
+# Funcionários são criados pelo adm (Edge Function staff-admin).
+enable_signup = true
+site_url = "http://localhost:5173"
+additional_redirect_urls = ["http://localhost:5173"]
+
+[functions.staff-admin]
+verify_jwt = true
